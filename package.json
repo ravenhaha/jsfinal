@@ -4,9 +4,10 @@
   "description": "Educational RPG game project used to explore npm, Babel, and ESLint.",
   "main": "src/index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1",
-    "build": "babel src -d dist",
-    "lint": "eslint ."
+    "test": "jest --coverage",
+    "lint": "eslint .",
+    "build": "webpack",
+    "start": "npx http-server dist"
   },
   "private": true,
   "repository": {
@@ -32,10 +33,16 @@
     "@babel/core": "^7.28.5",
     "@babel/preset-env": "^7.28.5",
     "@eslint/js": "^8.57.1",
+    "css-loader": "^7.1.2",
     "eslint": "^8.57.1",
     "eslint-config-airbnb-base": "^15.0.0",
     "eslint-plugin-import": "^2.32.0",
-    "globals": "^16.5.0"
+    "globals": "^16.5.0",
+    "html-webpack-plugin": "^5.6.5",
+    "jest": "^30.2.0",
+    "mini-css-extract-plugin": "^2.9.4",
+    "webpack": "^5.103.0",
+    "webpack-cli": "^6.0.1"
   },
   "dependencies": {
     "core-js": "^3.47.0"
